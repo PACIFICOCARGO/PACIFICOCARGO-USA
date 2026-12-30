@@ -1,0 +1,11 @@
+{
+  "name": "casillero-pacifico",
+  "version": "1.0.0",
+  "description": "Plataforma propia de casillero virtual USA-Colombia (Pacífico Cargo USA)",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "test": "node --no-warnings test/api.test.js && node --no-warnings test/canales.test.js"
+  }
+}
